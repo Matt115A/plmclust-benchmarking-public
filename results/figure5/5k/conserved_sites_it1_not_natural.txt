@@ -1,0 +1,309 @@
+Sites conserved in it1 but not in natural_proteins
+============================================================
+
+Position 4:
+  it1 conservation: 1.000
+  natural conservation: 0.333
+  it1 column: ---T--
+  natural column: -D--NE
+
+Position 5:
+  it1 conservation: 1.000
+  natural conservation: 0.500
+  it1 column: ---Q--
+  natural column: ----AS
+
+Position 11:
+  it1 conservation: 1.000
+  natural conservation: 0.200
+  it1 column: ---N--
+  natural column: -REKND
+
+Position 12:
+  it1 conservation: 1.000
+  natural conservation: 0.400
+  it1 column: ---I--
+  natural column: -QTNTV
+
+Position 13:
+  it1 conservation: 1.000
+  natural conservation: 0.333
+  it1 column: ---S--
+  natural column: QADSPP
+
+Position 15:
+  it1 conservation: 1.000
+  natural conservation: 0.500
+  it1 column: ---N--
+  natural column: STTTSA
+
+Position 32:
+  it1 conservation: 1.000
+  natural conservation: 0.333
+  it1 column: LLLLLL
+  natural column: TEKRKR
+
+Position 36:
+  it1 conservation: 1.000
+  natural conservation: 0.500
+  it1 column: GGGGGG
+  natural column: EPEAPP
+
+Position 48:
+  it1 conservation: 0.833
+  natural conservation: 0.500
+  it1 column: HHHRHH
+  natural column: ERDDDA
+
+Position 53:
+  it1 conservation: 1.000
+  natural conservation: 0.500
+  it1 column: WWWWWW
+  natural column: QRQQEG
+
+Position 56:
+  it1 conservation: 0.833
+  natural conservation: 0.333
+  it1 column: SSSSST
+  natural column: KHQIRR
+
+Position 59:
+  it1 conservation: 1.000
+  natural conservation: 0.333
+  it1 column: KKKKKK
+  natural column: GAEGPA
+
+Position 60:
+  it1 conservation: 0.833
+  natural conservation: 0.500
+  it1 column: AAAGAA
+  natural column: STTSTS
+
+Position 83:
+  it1 conservation: 1.000
+  natural conservation: 0.333
+  it1 column: LLLLLL
+  natural column: ETGQED
+
+Position 87:
+  it1 conservation: 1.000
+  natural conservation: 0.500
+  it1 column: CCCCCC
+  natural column: PPPADR
+
+Position 88:
+  it1 conservation: 1.000
+  natural conservation: 0.500
+  it1 column: VVVVVV
+  natural column: LVLVAL
+
+Position 95:
+  it1 conservation: 0.833
+  natural conservation: 0.167
+  it1 column: HHHRHH
+  natural column: ESTDGL
+
+Position 100:
+  it1 conservation: 0.833
+  natural conservation: 0.500
+  it1 column: PGPPPP
+  natural column: ATTVTV
+
+Position 109:
+  it1 conservation: 0.833
+  natural conservation: 0.500
+  it1 column: RKRRRR
+  natural column: APASSA
+
+Position 115:
+  it1 conservation: 0.833
+  natural conservation: 0.500
+  it1 column: TTTSTT
+  natural column: TAFTTN
+
+Position 121:
+  it1 conservation: 0.833
+  natural conservation: 0.333
+  it1 column: QQQQQG
+  natural column: SAKRKA
+
+Position 122:
+  it1 conservation: 1.000
+  natural conservation: 0.333
+  it1 column: AAAAAA
+  natural column: RHRHQA
+
+Position 124:
+  it1 conservation: 0.833
+  natural conservation: 0.500
+  it1 column: EEEEAE
+  natural column: AAIGAG
+
+Position 125:
+  it1 conservation: 0.833
+  natural conservation: 0.333
+  it1 column: TTTMTT
+  natural column: ADTRRG
+
+Position 134:
+  it1 conservation: 1.000
+  natural conservation: 0.500
+  it1 column: ----V-
+  natural column: ITIAIV
+
+Position 141:
+  it1 conservation: 1.000
+  natural conservation: 0.500
+  it1 column: AAAAAA
+  natural column: DPDPAP
+
+Position 142:
+  it1 conservation: 0.833
+  natural conservation: 0.500
+  it1 column: IIIAII
+  natural column: EGDDEE
+
+Position 150:
+  it1 conservation: 1.000
+  natural conservation: 0.500
+  it1 column: GGGGGG
+  natural column: PEAAPA
+
+Position 160:
+  it1 conservation: 1.000
+  natural conservation: 0.400
+  it1 column: GGGGGG
+  natural column: ATVI-V
+
+Position 168:
+  it1 conservation: 1.000
+  natural conservation: 0.500
+  it1 column: HHHHHH
+  natural column: --G--A
+
+Position 176:
+  it1 conservation: 0.833
+  natural conservation: 0.500
+  it1 column: GGGGAG
+  natural column: HVHPPH
+
+Position 186:
+  it1 conservation: 0.833
+  natural conservation: 0.500
+  it1 column: DDEDDD
+  natural column: LLLVGV
+
+Position 193:
+  it1 conservation: 0.833
+  natural conservation: 0.500
+  it1 column: YYYYYH
+  natural column: VTTIVV
+
+Position 203:
+  it1 conservation: 0.833
+  natural conservation: 0.500
+  it1 column: GGGGSG
+  natural column: MMLLML
+
+Position 210:
+  it1 conservation: 0.833
+  natural conservation: 0.500
+  it1 column: HHHHHQ
+  natural column: EPDPDD
+
+Position 213:
+  it1 conservation: 0.833
+  natural conservation: 0.333
+  it1 column: AAASAA
+  natural column: ADGSTA
+
+Position 220:
+  it1 conservation: 0.833
+  natural conservation: 0.333
+  it1 column: VVIVVV
+  natural column: PRKAQR
+
+Position 222:
+  it1 conservation: 1.000
+  natural conservation: 0.500
+  it1 column: AAAAAA
+  natural column: ILIIAT
+
+Position 244:
+  it1 conservation: 1.000
+  natural conservation: 0.333
+  it1 column: AAAAAA
+  natural column: TDLLED
+
+Position 248:
+  it1 conservation: 0.833
+  natural conservation: 0.500
+  it1 column: DDDEDD
+  natural column: IVILLL
+
+Position 249:
+  it1 conservation: 1.000
+  natural conservation: 0.500
+  it1 column: -AA---
+  natural column: ADDDEE
+
+Position 252:
+  it1 conservation: 1.000
+  natural conservation: 0.333
+  it1 column: GGGGGG
+  natural column: LIALAI
+
+Position 255:
+  it1 conservation: 1.000
+  natural conservation: 0.500
+  it1 column: PPPPPP
+  natural column: MVVIMM
+
+Position 259:
+  it1 conservation: 0.833
+  natural conservation: 0.500
+  it1 column: AAAGAA
+  natural column: VLIVVA
+
+Position 270:
+  it1 conservation: 1.000
+  natural conservation: 0.500
+  it1 column: HHHHHH
+  natural column: GAEAEE
+
+Position 280:
+  it1 conservation: 0.833
+  natural conservation: 0.333
+  it1 column: VVVIVV
+  natural column: RLDRDG
+
+Position 283:
+  it1 conservation: 0.833
+  natural conservation: 0.333
+  it1 column: EEEDEE
+  natural column: VKRVIL
+
+Position 294:
+  it1 conservation: 0.833
+  natural conservation: 0.500
+  it1 column: RRKRRR
+  natural column: ASASVA
+
+Position 297:
+  it1 conservation: 0.833
+  natural conservation: 0.500
+  it1 column: AASAAA
+  natural column: DETERE
+
+Position 306:
+  it1 conservation: 1.000
+  natural conservation: 0.333
+  it1 column: AAAAAA
+  natural column: R--S-A
+
+Position 307:
+  it1 conservation: 0.833
+  natural conservation: 0.333
+  it1 column: AAASAA
+  natural column: S--A-G
+

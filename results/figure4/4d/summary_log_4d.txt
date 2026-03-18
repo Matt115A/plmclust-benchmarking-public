@@ -1,0 +1,28 @@
+Biophysical Signals Analysis Summary
+===================================
+
+Run start: 2026-03-17 22:39:15
+Run end:   2026-03-17 22:39:26
+Duration:  0:00:11.065292
+
+Configuration:
+  PROJECT: 4d
+  Total units processed: 1
+  Successful: 1
+  Failed: 0
+
+Total clusters across all units: 6
+Total proteins across all units: 5335
+Total significant signals: 24/24
+
+Successful unit-by-unit results:
+
+  Unit: clusters
+    Clusters: 6
+    Proteins: 5335
+    Signals analyzed: 24
+    Significant signals: 24
+    Results directory: results/figure4/4d/clusters
+
+All results saved under: results/figure4/4d
+Each successful unit has its own subdirectory with complete biophysical analysis.

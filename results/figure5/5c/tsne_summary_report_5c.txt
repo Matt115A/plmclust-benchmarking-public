@@ -1,0 +1,34 @@
+============================================================
+T-SNE VISUALIZATION SUMMARY REPORT
+============================================================
+
+Dataset: 5c
+Total sequences: 2,929
+Number of clusters: 6
+
+CLUSTERING QUALITY METRICS:
+------------------------------
+Silhouette Score: 0.3319
+Calinski-Harabasz Score: 2054.04
+Davies-Bouldin Score: 1.0889
+
+CLUSTER SEPARATION METRICS:
+------------------------------
+Average inter-cluster distance: 57.3833
+Average intra-cluster distance: 24.3405
+Separation ratio: 2.3575
+
+CLUSTER SIZE DISTRIBUTION:
+------------------------------
+Largest cluster size: 582
+Smallest cluster size: 345
+Cluster size standard deviation: 79.87
+Cluster size coefficient of variation: 0.1636
+
+INTERPRETATION GUIDE:
+------------------------------
+• Silhouette Score: Higher is better (range: -1 to 1)
+• Calinski-Harabasz Score: Higher is better
+• Davies-Bouldin Score: Lower is better
+• Separation Ratio: Higher indicates better cluster separation
+• Cluster Size CV: Lower indicates more balanced cluster sizes

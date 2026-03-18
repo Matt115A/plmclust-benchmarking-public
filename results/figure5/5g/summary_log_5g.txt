@@ -1,0 +1,28 @@
+Biophysical Signals Analysis Summary
+===================================
+
+Run start: 2026-03-18 07:54:19
+Run end:   2026-03-18 07:54:29
+Duration:  0:00:10.086983
+
+Configuration:
+  PROJECT: 5g
+  Total units processed: 1
+  Successful: 1
+  Failed: 0
+
+Total clusters across all units: 6
+Total proteins across all units: 2929
+Total significant signals: 24/24
+
+Successful unit-by-unit results:
+
+  Unit: clusters
+    Clusters: 6
+    Proteins: 2929
+    Signals analyzed: 24
+    Significant signals: 24
+    Results directory: results/figure5/5g/clusters
+
+All results saved under: results/figure5/5g
+Each successful unit has its own subdirectory with complete biophysical analysis.

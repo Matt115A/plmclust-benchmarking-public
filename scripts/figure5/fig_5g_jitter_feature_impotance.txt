@@ -1,0 +1,151 @@
+# jitter_feature_impotance.txt
+# Offline, robust parser + plotter for effect sizes (η²) from a markdown report.
+
+import sys
+import argparse
+import re
+from pathlib import Path
+import matplotlib
+matplotlib.use("Agg")  # ensures saving works in headless shells / SSH
+import matplotlib.pyplot as plt
+import pandas as pd
+import numpy as np
+
+def find_report(explicit_path: str | None) -> Path:
+    if explicit_path:
+        p = Path(explicit_path).expanduser()
+        if not p.exists():
+            sys.exit(f"[ERROR] Report file not found: {p}")
+        return p
+    # Default candidate locations relative to current working dir
+    candidates = [
+        Path("biophysical_signals_report.md"),
+        Path("../biophysical_signals_report.md"),
+        Path("../../biophysical_signals_report.md"),
+    ]
+    for p in candidates:
+        if p.exists():
+            return p
+    sys.exit("[ERROR] Could not find biophysical_signals_report.md in ., .., or ../.. . "
+             "Pass --report <path>.")
+
+def parse_effect_sizes(text: str) -> pd.DataFrame:
+    """
+    Returns a DataFrame with columns: signal, eta2
+    Parsing strategy:
+      1) Split by H3 sections (### Title) and search inside each section body for an effect size line.
+      2) If missing in a section body, also look for a markdown table-style effect-size row.
+      3) As a fallback, scan line-by-line and pair the effect-size value with the most recent H3.
+    """
+    # Accept η, eta; accept ^2 or superscript ²; tolerate bold/space and ASCII or full-width colon.
+    eff_pat = re.compile(
+        r"(?is)"                                  # i:ignore case, s:dot matches newline
+        r"effect\s*size\s*"
+        r"\(\s*(?:η|eta)\s*(?:\^?\s*2|²)\s*\)"
+        r"\s*[*\s]*[:：]\s*"
+        r"([-+]?\d+(?:\.\d+)?(?:[eE][-+]?\d+)?)"
+    )
+
+    # Table row like: "| Effect size (η²) | 0.055 |"
+    eff_table_pat = re.compile(
+        r"(?is)^\s*\|\s*effect\s*size\s*\(\s*(?:η|eta)\s*(?:\^?\s*2|²)\s*\)\s*\|\s*"
+        r"([-+]?\d+(?:\.\d+)?(?:[eE][-+]?\d+)?)\s*\|",
+        re.MULTILINE
+    )
+
+    # Split into H3 sections
+    sections = re.split(r"(?m)^###\s+", text)
+    pairs: list[tuple[str, float]] = []
+
+    # 1) Section-scoped search
+    for chunk in sections[1:]:
+        title, _, body = chunk.partition("\n")
+        title = title.strip()
+        m = eff_pat.search(body)
+        if not m:
+            m = eff_table_pat.search(body)
+        if m:
+            try:
+                val = float(m.group(1))
+                pairs.append((title, val))
+            except ValueError:
+                pass
+
+    # 2) Fallback: line-by-line, pairing with nearest previous H3
+    if not pairs:
+        current = None
+        for line in text.splitlines():
+            h = re.match(r"^\s*###\s+(.*?)\s*$", line)
+            if h:
+                current = h.group(1).strip()
+                continue
+            m = eff_pat.search(line) or eff_table_pat.search(line)
+            if m and current:
+                try:
+                    pairs.append((current, float(m.group(1))))
+                except ValueError:
+                    pass
+
+    if not pairs:
+        # Diagnostics to help spot formatting issues quickly
+        h3_count = len([1 for _ in re.finditer(r"(?m)^###\s+", text)])
+        eff_lines = [ln for ln in text.splitlines() if re.search(r"(?i)effect\s*size", ln)]
+        sys.exit(
+            "No effect sizes found next to H3 headings.\n"
+            f"H3 headings seen: {h3_count}; lines mentioning 'Effect size': {len(eff_lines)}.\n"
+            "If your headings use a different level than '###', adjust the regex accordingly."
+        )
+
+    df = pd.DataFrame(pairs, columns=["signal", "eta2"]).drop_duplicates(subset=["signal"])
+    return df.sort_values("eta2", ascending=False, ignore_index=True)
+
+def make_plot(df: pd.DataFrame, out_png: Path, report_name: str) -> None:
+    x = df["eta2"].to_numpy()
+    rng = np.random.default_rng(42)
+    y = rng.uniform(0.15, 0.35, size=len(df))  # jitter above x-axis
+
+    plt.figure(figsize=(7, 2.2), dpi=150)
+    plt.scatter(x, y, s=100, marker="o", color='black')  # no explicit color
+    plt.yticks([])
+    plt.xlabel(f"Effect size (η²) parsed from {report_name}")
+    ax = plt.gca()
+    for spine in ["top", "right", "left"]:
+        ax.spines[spine].set_visible(False)
+    ax.spines["bottom"].set_linewidth(0.8)
+    plt.ylim(0, 0.5)
+    plt.tight_layout()
+
+    out_png.parent.mkdir(parents=True, exist_ok=True)
+    print("Saving plot to:", out_png.resolve())
+    plt.savefig(out_png)
+    plt.close()
+
+def main(argv=None):
+    p = argparse.ArgumentParser(description="Parse effect sizes (η²) from a markdown report and plot jitter.")
+    p.add_argument("--report", type=str, default="results/figure5/5g/biophysical_signals_report.md",
+                   help="Path to biophysical_signals_report.md")
+    p.add_argument("--out-prefix", type=str, default="results/figure5/5g/jitter_feature_importance_from_report",
+                   help="Output prefix (no extension). Produces <prefix>.csv and <prefix>.png")
+    args = p.parse_args(argv)
+
+    report_path = find_report(args.report)
+    text = report_path.read_text(encoding="utf-8", errors="replace")
+
+    df = parse_effect_sizes(text)
+
+    out_prefix = Path(args.out_prefix)
+    out_csv = out_prefix.with_suffix(".csv")
+    out_png = out_prefix.with_suffix(".png")
+
+    df.to_csv(out_csv, index=False)
+    print("Saved CSV to:", out_csv.resolve())
+
+    # Show a brief summary for quick sanity-check
+    print("\nTop signals by η²:")
+    print(df.head(8).to_string(index=False))
+
+    make_plot(df, out_png, report_path.name)
+    print("Done.")
+
+if __name__ == "__main__":
+    main()

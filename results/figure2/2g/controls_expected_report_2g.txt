@@ -1,0 +1,20 @@
+Figure 2g Expected Controls Report
+=================================
+
+Run start: 2026-02-16 11:56:58
+Run end:   2026-02-16 11:58:48
+Duration:  0:01:50.492063
+
+Sequences: 315
+k values: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+n_runs: 10
+subsample_frac: 0.8
+
+Outputs:
+  - results/figure2/2g/stability_metrics_feature_shuffle_2g.csv
+  - results/figure2/2g/stability_metrics_gaussian_cov_2g.csv
+  - results/figure2/2g/stability_metrics_subsample_2g.csv
+  - results/figure2/2g/controls_expected_report_2g.txt
+  - results/figure2/2g/stability_by_k_feature_shuffle_2g.png
+  - results/figure2/2g/stability_by_k_gaussian_cov_2g.png
+  - results/figure2/2g/stability_by_k_subsample_2g.png

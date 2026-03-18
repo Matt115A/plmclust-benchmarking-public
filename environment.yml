@@ -1,0 +1,34 @@
+name: plm-clust-manuscript
+channels:
+  - conda-forge
+  - bioconda
+  - pytorch
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - pandas
+  - scipy
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - biopython
+  - tqdm
+  - pyyaml
+  - umap-learn
+  - threadpoolctl
+  - psutil
+  - ete3
+  - openpyxl
+  - lxml
+  - pytorch
+  - mafft
+  - muscle
+  - fasttree
+  - iqtree
+  - pip:
+      - fair-esm
+      - transformers
+      - sentencepiece
+      - ankh

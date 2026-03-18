@@ -1,0 +1,23 @@
+{
+  "dataset_info": {
+    "total_sequences": 5335,
+    "total_clusters": 6,
+    "target_name": "4c"
+  },
+  "clustering_quality": {
+    "silhouette_score": 0.18212490682607696,
+    "calinski_harabasz_score": 2511.771263955629,
+    "davies_bouldin_score": 1.2375471336438912
+  },
+  "cluster_separation": {
+    "avg_inter_cluster_distance": 70.03217564157892,
+    "avg_intra_cluster_distance": 39.07733440709666,
+    "separation_ratio": 1.7921431106841488
+  },
+  "cluster_size_distribution": {
+    "cluster_size_std": 701.6855183532483,
+    "cluster_size_cv": 0.7891495988977488,
+    "largest_cluster_size": "1936",
+    "smallest_cluster_size": "216"
+  }
+}

@@ -1,0 +1,28 @@
+Biophysical Signals Analysis Summary
+===================================
+
+Run start: 2026-02-15 18:44:49
+Run end:   2026-02-15 18:44:55
+Duration:  0:00:05.972892
+
+Configuration:
+  PROJECT: 2i
+  Total units processed: 1
+  Successful: 1
+  Failed: 0
+
+Total clusters across all units: 6
+Total proteins across all units: 1193
+Total significant signals: 24/24
+
+Successful unit-by-unit results:
+
+  Unit: clusters
+    Clusters: 6
+    Proteins: 1193
+    Signals analyzed: 24
+    Significant signals: 24
+    Results directory: results/figure2/2i/clusters
+
+All results saved under: results/figure2/2i
+Each successful unit has its own subdirectory with complete biophysical analysis.

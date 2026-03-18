@@ -1,0 +1,25 @@
+signal_name,signal_description,signal_category,effect_size_eta_squared,effect_size_interpretation,anova_p_value,bh_corrected_p_value,bonferroni_corrected_p_value,bh_significant,bonferroni_significant
+proline_ratio,Proline ratio,amino_acid_composition,0.5409442386216373,Large,9.02950091412544e-198,2.1670802193901056e-196,2.1670802193901056e-196,True,True
+aromaticity,Protein aromaticity,thermodynamic_properties,0.4760469154697776,Large,9.027879235404095e-164,1.0833455082484913e-162,2.1666910164969826e-162,True,True
+hydrophilic_aa,Hydrophilic amino acid ratio,amino_acid_composition,0.4506340271519395,Large,1.3424212406796902e-151,1.0739369925437522e-150,3.2218109776312566e-150,True,True
+molecular_weight,Protein molecular weight,basic_properties,0.4119157461849279,Large,4.207412200038899e-134,2.5244473200233395e-133,1.0097789280093358e-132,True,True
+hydrophobic_aa,Hydrophobic amino acid ratio,amino_acid_composition,0.3797804821500469,Large,1.926037608013618e-120,9.244980518465367e-120,4.6224902592326834e-119,True,True
+length,Protein sequence length,basic_properties,0.3679093875758903,Large,1.4154562751772412e-115,5.661825100708965e-115,3.397095060425379e-114,True,True
+flexibility,Protein flexibility,structural_properties,0.3033672550271406,Large,1.2193761376601247e-90,4.180718186263285e-90,2.9265027303842994e-89,True,True
+phosphorylation_sites,Predicted phosphorylation sites,sequence_patterns,0.28244679662013306,Large,4.639423819228179e-83,1.3918271457684538e-82,1.113461716614763e-81,True,True
+acidic_aa,Acidic amino acid ratio,charge_properties,0.2790104728891671,Large,7.761760172060881e-82,2.0698027125495681e-81,1.8628224412946113e-80,True,True
+glycine_ratio,Glycine ratio,amino_acid_composition,0.27083915065876785,Large,5.963934037161938e-79,1.431344168918865e-78,1.4313441689188652e-77,True,True
+turn_fraction,Beta turn fraction,structural_properties,0.26394660255017643,Large,1.5271230129577295e-76,3.331904755544137e-76,3.665095231098551e-75,True,True
+sheet_fraction,Beta sheet fraction,structural_properties,0.2549446011949286,Large,1.9708175392837686e-73,3.941635078567537e-73,4.729962094281045e-72,True,True
+gravy,Grand Average of Hydropathy,thermodynamic_properties,0.2379610623290356,Large,1.1470299268690564e-67,2.1175937111428735e-67,2.7528718244857355e-66,True,True
+glycosylation_sites,N-glycosylation sites,sequence_patterns,0.22866812238814832,Large,1.4390126018355116e-64,2.466878746003734e-64,3.4536302444052275e-63,True,True
+charged_aa,Charged amino acid ratio,amino_acid_composition,0.22335921153930702,Large,8.14444988837966e-63,1.3031119821407456e-62,1.9546679732111184e-61,True,True
+charge_at_pH7,Protein charge at pH 7,charge_properties,0.20650950848550456,Large,2.4688456523612104e-57,3.7032684785418156e-57,5.925229565666905e-56,True,True
+isoelectric_point,Protein isoelectric point,charge_properties,0.1925639788576459,Large,6.886265714289456e-53,9.721786890761584e-53,1.6527037714294694e-51,True,True
+cysteine_ratio,Cysteine ratio,amino_acid_composition,0.15538471282660885,Large,2.0090920319704515e-41,2.678789375960602e-41,4.8218208767290835e-40,True,True
+helix_fraction,Alpha helix fraction,structural_properties,0.15446313284634966,Large,3.804122836328358e-41,4.805207793256873e-41,9.12989480718806e-40,True,True
+instability_index,Protein instability index,thermodynamic_properties,0.10145234092596458,Medium,9.628970715138614e-26,1.1554764858166338e-25,2.3109529716332675e-24,True,True
+basic_aa,Basic amino acid ratio,charge_properties,0.09297029852168519,Medium,2.2355942852139447e-23,2.5549648973873652e-23,5.365426284513467e-22,True,True
+signal_peptide,Signal peptide probability,sequence_patterns,0.05531752276423918,Small,3.183406330811158e-13,3.472806906339445e-13,7.64017519394678e-12,True,True
+n_terminal_charge,N-terminal charge,sequence_patterns,0.04032494361307416,Small,2.305419126282357e-09,2.4056547404685464e-09,5.533005903077657e-08,True,True
+c_terminal_charge,C-terminal charge,sequence_patterns,0.036188028660355476,Small,2.5351078745766037e-08,2.5351078745766037e-08,6.084258898983849e-07,True,True

@@ -1,0 +1,33 @@
+Sequence Similarity Analysis Summary
+==================================
+
+Run start: 2026-02-15 18:18:17
+Run end:   2026-02-15 18:21:48
+Duration:  0:03:30.563581
+
+Configuration:
+  PROJECT: 2h
+  Total units processed: 1
+  Successful: 1
+  Failed: 0
+
+Total clusters across all units: 6
+Total sequences across all units: 1193
+Total similarity pairs: 1000
+Average within-cluster similarity: 0.467
+Average between-cluster similarity: 0.346
+Average similarity difference: 0.121
+
+Successful unit-by-unit results:
+
+  Unit: clusters
+    Clusters: 6
+    Sequences: 1193
+    Similarity pairs: 1000
+    Within-cluster similarity: 0.467
+    Between-cluster similarity: 0.346
+    Similarity difference: 0.121
+    Results directory: results/figure2/2h/clusters
+
+All results saved under: results/figure2/2h
+Each successful unit has its own subdirectory with complete sequence similarity analysis.

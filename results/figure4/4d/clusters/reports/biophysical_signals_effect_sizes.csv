@@ -1,0 +1,25 @@
+signal_name,signal_description,signal_category,effect_size_eta_squared,effect_size_interpretation,anova_p_value,bh_corrected_p_value,bonferroni_corrected_p_value,bh_significant,bonferroni_significant
+glycosylation_sites,N-glycosylation sites,sequence_patterns,0.6589705733349145,Large,0.0,0.0,0.0,True,True
+isoelectric_point,Protein isoelectric point,charge_properties,0.6203535153415544,Large,0.0,0.0,0.0,True,True
+charge_at_pH7,Protein charge at pH 7,charge_properties,0.6014672873287852,Large,0.0,0.0,0.0,True,True
+acidic_aa,Acidic amino acid ratio,charge_properties,0.5127503299674475,Large,0.0,0.0,0.0,True,True
+basic_aa,Basic amino acid ratio,charge_properties,0.4256277519647324,Large,0.0,0.0,0.0,True,True
+glycine_ratio,Glycine ratio,amino_acid_composition,0.38288448351659543,Large,0.0,0.0,0.0,True,True
+charged_aa,Charged amino acid ratio,amino_acid_composition,0.3685433805926001,Large,0.0,0.0,0.0,True,True
+helix_fraction,Alpha helix fraction,structural_properties,0.36741875424905474,Large,0.0,0.0,0.0,True,True
+signal_peptide,Signal peptide probability,sequence_patterns,0.3363668275708272,Large,0.0,0.0,0.0,True,True
+aromaticity,Protein aromaticity,thermodynamic_properties,0.2812349339245081,Large,0.0,0.0,0.0,True,True
+flexibility,Protein flexibility,structural_properties,0.2651096914651453,Large,0.0,0.0,0.0,True,True
+turn_fraction,Beta turn fraction,structural_properties,0.262806356349424,Large,0.0,0.0,0.0,True,True
+n_terminal_charge,N-terminal charge,sequence_patterns,0.2596734426402298,Large,0.0,0.0,0.0,True,True
+sheet_fraction,Beta sheet fraction,structural_properties,0.22488798380519417,Large,1.800999688688013e-291,3.087428037750879e-291,4.3223992528512307e-290,True,True
+length,Protein sequence length,basic_properties,0.22149963114719717,Large,1.964012013121892e-286,3.142419220995027e-286,4.7136288314925405e-285,True,True
+molecular_weight,Protein molecular weight,basic_properties,0.20841867052835694,Large,3.4339819961333427e-267,5.150972994200014e-267,8.241556790720022e-266,True,True
+proline_ratio,Proline ratio,amino_acid_composition,0.20778915745088183,Large,2.842644056162805e-266,4.0131445498769014e-266,6.822345734790732e-265,True,True
+hydrophobic_aa,Hydrophobic amino acid ratio,amino_acid_composition,0.20634841743121707,Large,3.56260031545463e-264,4.750133753939507e-264,8.550240757091112e-263,True,True
+gravy,Grand Average of Hydropathy,thermodynamic_properties,0.18430941018499458,Large,1.4930092997486424e-232,1.885906483893022e-232,3.5832223193967417e-231,True,True
+phosphorylation_sites,Predicted phosphorylation sites,sequence_patterns,0.17916367533670507,Large,2.7083837809250946e-225,3.2500605371101135e-225,6.500121074220227e-224,True,True
+c_terminal_charge,C-terminal charge,sequence_patterns,0.14836763207816422,Large,8.518873054763581e-183,9.735854919729808e-183,2.0445295331432597e-181,True,True
+instability_index,Protein instability index,thermodynamic_properties,0.14628778083257768,Large,5.543902853740285e-180,6.047894022262129e-180,1.3305366848976684e-178,True,True
+cysteine_ratio,Cysteine ratio,amino_acid_composition,0.12022791181302156,Medium,2.5776913716501576e-145,2.6897649095479906e-145,6.186459291960379e-144,True,True
+hydrophilic_aa,Hydrophilic amino acid ratio,amino_acid_composition,0.08708015483395791,Medium,1.0007411759154301e-102,1.0007411759154301e-102,2.4017788221970323e-101,True,True

@@ -1,0 +1,51 @@
+================================================================================
+PLMClustV2 Clinical Variant Prediction Performance Report
+================================================================================
+
+POOLED PERFORMANCE (All variants across all proteins)
+--------------------------------------------------------------------------------
+Total variants: 6,421
+  - Pathogenic: 4,153 (64.7%)
+  - Benign: 2,268 (35.3%)
+
+AUC (Area Under ROC Curve): 0.8635
+Average Precision: 0.9200
+Cohen's d (Effect Size): 1.1768
+Mann-Whitney U statistic: 8133159.50
+P-value (pathogenic > benign): 0.00e+00
+
+INTERPRETATION:
+✓ HIGHLY SIGNIFICANT: PLMClustV2 scores are significantly higher for pathogenic variants (p < 0.001)
+✓ GOOD DISCRIMINATION: AUC = 0.863 indicates good discriminative ability
+✓ LARGE EFFECT SIZE: Cohen's d = 1.177 (large effect)
+
+================================================================================
+
+PER-PROTEIN STATISTICS
+--------------------------------------------------------------------------------
+Number of proteins evaluated: 100
+
+AUC Summary:
+  Mean ± Std: 0.893 ± 0.102
+  Median [IQR]: 0.929 [0.845-0.967]
+  Range: 0.568 - 1.000
+  Proteins with AUC > 0.7: 93 (93.0%)
+  Proteins with AUC > 0.5: 100 (100.0%)
+
+P-value Summary (pathogenic > benign):
+  Proteins with p < 0.001: 68 (68.0%)
+  Proteins with p < 0.01: 84 (84.0%)
+  Proteins with p < 0.05: 90 (90.0%)
+
+
+Top 10 Proteins by AUC:
+  NP_001091738.1: AUC=1.000, p=6.21e-05, d=3.73, n=21
+  NP_219487.3: AUC=1.000, p=1.55e-04, d=4.00, n=15
+  NP_212134.3: AUC=1.000, p=7.77e-04, d=6.33, n=13
+  NP_060958.2: AUC=1.000, p=2.08e-06, d=3.68, n=25
+  NP_689606.2: AUC=1.000, p=3.33e-04, d=4.09, n=15
+  NP_000329.2: AUC=1.000, p=2.00e-04, d=3.47, n=15
+  NP_061950.2: AUC=1.000, p=3.14e-05, d=3.24, n=18
+  NP_006149.2: AUC=1.000, p=1.17e-04, d=2.58, n=18
+  NP_003027.1: AUC=0.993, p=3.88e-08, d=3.26, n=41
+  NP_000081.2: AUC=0.992, p=3.64e-13, d=3.42, n=290

@@ -1,0 +1,89 @@
+import numpy as np
+import matplotlib.pyplot as plt
+from matplotlib import cm
+import os
+import seaborn as sns
+
+plt.rcParams.update({
+    'font.size': 10,
+    'axes.titlesize': 12,
+    'axes.labelsize': 10,
+    'xtick.labelsize': 9,
+    'ytick.labelsize': 9,
+    'legend.fontsize': 9,
+    'figure.titlesize': 12,
+    'figure.dpi': 300,
+    'savefig.dpi': 300,
+    'axes.spines.top': False,
+    'axes.spines.right': False,
+    'axes.linewidth': 0.8,
+    'xtick.direction': 'out',
+    'ytick.direction': 'out',
+    'xtick.major.size': 3,
+    'ytick.major.size': 3,
+})
+import seaborn as sns
+
+# Data in desired order: SrIRED, C0, C1, C2,C3, C4
+labels = ["SrIRED", "C0", "C1", "C2", "C3", "C4"]
+means = np.array([0.747780799, 0.021699313, 1.160270789, 0.146974422, 0.01350353, 0.180051306])
+stds  = np.array([0.236440688, 0.004354634, 0.02611773, 0.015589241, 0.016712115, 0.010563231])
+
+# Set negative means to zero and identify which to show error bars for
+means_adj = np.clip(means, 0, None)
+show_err = means > 0  # only show error bars for original positive means
+
+# Create plot
+fig, ax = plt.subplots(figsize=(8, 5))
+
+n = len(labels)
+bar_height = 0.8
+y_positions = np.arange(n)
+
+# Solid color palette (match Fig 4d cluster colors; keep SrIRED grey)
+cluster_palette = sns.color_palette("deep", 10)
+sried_color = "#7f7f7f"
+
+def label_to_color(label):
+    if label == "SrIRED":
+        return sried_color
+    if label.startswith("C") and label[1:].isdigit():
+        return cluster_palette[int(label[1:]) % len(cluster_palette)]
+    return cluster_palette[1]
+
+# Plot each bar with solid fill and conditionally add error bars
+colors = [label_to_color(label) for label in labels]
+ax.barh(y_positions, means_adj, height=bar_height, color=colors, edgecolor='none')
+for y, (m_adj, m_orig, std) in enumerate(zip(means_adj, means, stds)):
+    if m_orig > 0:
+        ax.errorbar(
+            m_adj, y,
+            xerr=std,
+            fmt='none',
+            ecolor='black',
+            capsize=4,
+            linewidth=1
+        )
+
+# Configure axes
+ax.set_yticks(y_positions)
+ax.set_yticklabels(labels)
+ax.set_xlabel("Specific activity against cpachx it1 (s-1)")
+ax.set_xlim(0, means_adj.max() + stds.max())
+ax.set_ylim(-0.5, n - 0.5)
+
+# Remove gridlines and keep left/bottom spines only
+ax.grid(False)
+ax.spines['top'].set_visible(False)
+ax.spines['right'].set_visible(False)
+ax.spines['left'].set_visible(True)
+ax.spines['bottom'].set_visible(True)
+
+# Invert y-axis so SrIRED is at top
+ax.invert_yaxis()
+
+plt.tight_layout()
+output_path = os.path.join('results', 'figure5', '5i', 'pLM-clust-mepy-It1.png')
+os.makedirs(os.path.dirname(output_path), exist_ok=True)
+plt.savefig(output_path)
+plt.show()

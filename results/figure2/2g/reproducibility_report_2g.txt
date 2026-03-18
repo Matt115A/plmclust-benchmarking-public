@@ -1,0 +1,152 @@
+K-means Reproducibility Assessment Report
+=========================================
+
+Run start: 2026-03-17 22:29:33
+Run end:   2026-03-17 22:34:18
+Duration:  0:04:44.824429
+
+Configuration:
+  TARGET: 2g
+  k_values: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  n_runs: 10
+  random_seeds: [42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+  algorithm: kmeans
+  sequences: 315
+
+Inputs:
+  - data/figure2/2g/GH166_sequences_trimmed.fasta
+  - data/figure2/2g/GH16_18_sequences_trimmed.fasta
+  - data/figure2/2g/GH16_24_sequences_trimmed.fasta
+  - data/figure2/2g/GH172_sequences_trimmed.fasta
+  - data/figure2/2g/GH43_19_sequences_trimmed.fasta
+  - data/figure2/2g/GH43_25_sequences_trimmed.fasta
+  - data/figure2/2g/GH43_31_sequences_trimmed.fasta
+  - data/figure2/2g/GH47_sequences_trimmed.fasta
+  - data/figure2/2g/GH90_sequences_trimmed.fasta
+
+Outputs:
+  - results/figure2/2g/stability_metrics_2g.csv
+  - results/figure2/2g/cluster_assignments_2g.csv
+  - results/figure2/2g/embeddings_2g.npy
+  - results/figure2/2g/stability_by_k_2g.png
+  - results/figure2/2g/reproducibility_heatmap_2g.png
+  - results/figure2/2g/algorithm_comparison_2g.png
+
+Stability Summary:
+=================
+
+k=2:
+  ARI: 0.863 ± 0.120 (CV: 0.139)
+  NMI: 0.834 ± 0.141 (CV: 0.169)
+  Jaccard: 0.880 ± 0.103 (CV: 0.118)
+
+k=3:
+  ARI: 0.997 ± 0.007 (CV: 0.007)
+  NMI: 0.994 ± 0.012 (CV: 0.012)
+  Jaccard: 0.996 ± 0.008 (CV: 0.008)
+
+k=4:
+  ARI: 0.878 ± 0.194 (CV: 0.221)
+  NMI: 0.900 ± 0.136 (CV: 0.151)
+  Jaccard: 0.867 ± 0.197 (CV: 0.227)
+
+k=5:
+  ARI: 0.926 ± 0.072 (CV: 0.078)
+  NMI: 0.948 ± 0.047 (CV: 0.049)
+  Jaccard: 0.898 ± 0.099 (CV: 0.110)
+
+k=6:
+  ARI: 0.884 ± 0.098 (CV: 0.111)
+  NMI: 0.927 ± 0.059 (CV: 0.064)
+  Jaccard: 0.839 ± 0.135 (CV: 0.160)
+
+k=7:
+  ARI: 0.991 ± 0.006 (CV: 0.006)
+  NMI: 0.991 ± 0.006 (CV: 0.006)
+  Jaccard: 0.986 ± 0.010 (CV: 0.010)
+
+k=8:
+  ARI: 0.990 ± 0.006 (CV: 0.006)
+  NMI: 0.990 ± 0.006 (CV: 0.006)
+  Jaccard: 0.983 ± 0.011 (CV: 0.011)
+
+k=9:
+  ARI: 0.942 ± 0.054 (CV: 0.057)
+  NMI: 0.957 ± 0.031 (CV: 0.032)
+  Jaccard: 0.910 ± 0.081 (CV: 0.089)
+
+k=10:
+  ARI: 0.885 ± 0.078 (CV: 0.088)
+  NMI: 0.928 ± 0.033 (CV: 0.036)
+  Jaccard: 0.828 ± 0.110 (CV: 0.133)
+
+k=11:
+  ARI: 0.850 ± 0.059 (CV: 0.069)
+  NMI: 0.916 ± 0.029 (CV: 0.032)
+  Jaccard: 0.773 ± 0.081 (CV: 0.105)
+
+k=12:
+  ARI: 0.830 ± 0.060 (CV: 0.072)
+  NMI: 0.909 ± 0.027 (CV: 0.030)
+  Jaccard: 0.745 ± 0.080 (CV: 0.108)
+
+k=13:
+  ARI: 0.809 ± 0.060 (CV: 0.074)
+  NMI: 0.902 ± 0.025 (CV: 0.028)
+  Jaccard: 0.717 ± 0.077 (CV: 0.108)
+
+k=14:
+  ARI: 0.815 ± 0.055 (CV: 0.068)
+  NMI: 0.898 ± 0.024 (CV: 0.027)
+  Jaccard: 0.723 ± 0.072 (CV: 0.099)
+
+k=15:
+  ARI: 0.769 ± 0.077 (CV: 0.099)
+  NMI: 0.887 ± 0.026 (CV: 0.029)
+  Jaccard: 0.667 ± 0.094 (CV: 0.140)
+
+k=16:
+  ARI: 0.727 ± 0.060 (CV: 0.082)
+  NMI: 0.872 ± 0.025 (CV: 0.029)
+  Jaccard: 0.614 ± 0.069 (CV: 0.113)
+
+k=17:
+  ARI: 0.753 ± 0.071 (CV: 0.094)
+  NMI: 0.885 ± 0.025 (CV: 0.028)
+  Jaccard: 0.645 ± 0.087 (CV: 0.135)
+
+k=18:
+  ARI: 0.706 ± 0.064 (CV: 0.091)
+  NMI: 0.875 ± 0.022 (CV: 0.025)
+  Jaccard: 0.588 ± 0.074 (CV: 0.126)
+
+k=19:
+  ARI: 0.729 ± 0.061 (CV: 0.083)
+  NMI: 0.889 ± 0.022 (CV: 0.025)
+  Jaccard: 0.614 ± 0.070 (CV: 0.115)
+
+k=20:
+  ARI: 0.756 ± 0.051 (CV: 0.068)
+  NMI: 0.894 ± 0.021 (CV: 0.024)
+  Jaccard: 0.645 ± 0.062 (CV: 0.096)
+
+Most Stable k: 3 (combined stability: 0.995)
+
+Control Results:
+================
+
+RANDOM_PERMUTATION Control:
+  k=5 ARI: -0.000 ± 0.005
+  k=5 NMI: 0.017 ± 0.006
+
+RANDOM_DATA Control:
+  k=5 ARI: 0.005 ± 0.021
+  k=5 NMI: 0.028 ± 0.017
+
+Notes:
+  - Embeddings: ESM2 t33_650M_UR50D
+  - Clustering: KMeans with n_init=10
+  - Stability metrics: ARI, NMI, Jaccard similarity
+  - Reproducibility assessed across multiple random seeds
+  - Controls included: Random permutation, Random data, Synthetic clustered data
+  - Algorithm comparison: K-means, Hierarchical, Spectral clustering

@@ -1,0 +1,346 @@
+header,Dim1,Dim2,cluster,nll_score
+>WP_119927492.1 NAD(P)-dependent oxidoreductase [Bailinhaonella thermotolerans],-15.344921,-7.337981,5,0.19966462540299926
+>WP_093603314.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],-13.794945,-2.5385516,4,0.2344841748375684
+>WP_066946639.1 NAD(P)-dependent oxidoreductase [Streptomyces lushanensis],-13.778849,-2.6103175,4,0.2364302098951757
+>WP_361955119.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],-12.831758,-3.5012584,5,0.23442255484091268
+>WP_427155611.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. TRM70308],-17.730547,-2.4616253,4,0.2403992617808058
+>WP_309049582.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],-11.487373,-5.6914167,4,0.23129241426112288
+>WP_265950468.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],-17.73539,-2.51663,4,0.24180220281798703
+>WP_383309192.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],-9.653914,-5.1918507,5,0.24027759081696812
+>WP_383289440.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],-9.61635,-5.1395297,5,0.24523366640691888
+>WP_400695002.1 NAD(P)-dependent oxidoreductase [Streptomyces xanthochromogenes],21.430794,10.338268,4,0.24606038756289725
+>WP_161256056.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptomyces],21.423153,10.345487,4,0.24888359975006621
+>WP_385851370.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC127129],-9.554939,-5.1905403,5,0.23413812297664277
+>WP_073874698.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],-15.247931,0.91794056,4,0.2314599844125601
+>WP_359821226.1 NAD(P)-dependent oxidoreductase [Kitasatospora sp. NPDC036755],-18.457157,-1.9798479,4,0.24055713155995245
+>WP_383221517.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC056470],-9.410386,-5.066777,5,0.2405911537065898
+>WP_380943304.1 NAD(P)-dependent oxidoreductase [Streptomyces cyaneofuscatus],-16.540854,-0.17449509,4,0.22683417278787363
+>WP_189766438.1 NAD(P)-dependent oxidoreductase [Streptomyces xanthochromogenes],21.412695,10.354297,4,0.25094387248411015
+>WP_167151123.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. MBT27],21.410803,10.34188,4,0.2563210697497352
+>WP_009330409.1 NAD(P)-dependent oxidoreductase [Streptomyces ipomoeae],-17.325998,-6.657637,4,0.2263647226186899
+>WP_415957414.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. 021-4],-18.140213,1.4340634,4,0.2290769851327341
+>WP_327219063.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptomyces],-16.590012,0.34263602,4,0.2287919672835232
+>WP_388129082.1 NAD(P)-dependent oxidoreductase [Streptomyces cyaneofuscatus],-17.04824,-0.3188883,4,0.22857655809077132
+>WP_381003995.1 NAD(P)-dependent oxidoreductase [Streptomyces cyaneofuscatus],-16.970858,1.9813242,4,0.23341670722068353
+>WP_326705015.1 NAD(P)-dependent oxidoreductase [Streptomyces cyaneofuscatus],-17.618477,1.4532913,4,0.2254677456756898
+>WP_202591175.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],-17.139494,1.348628,4,0.2268933962818771
+>WP_384540027.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC058662],-19.274416,-6.500129,4,0.23021192773927415
+>WP_030565126.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptomyces],-17.76266,0.8017476,4,0.2245491053348401
+>WP_389196861.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC005794],-15.429543,0.48606566,4,0.23385216958546717
+>WP_380958802.1 NAD(P)-dependent oxidoreductase [Streptomyces cyaneofuscatus],-17.17326,0.854625,4,0.22596373286933005
+>WP_189877257.1 NAD(P)-dependent oxidoreductase [Streptomyces bluensis],-18.212376,-6.896404,4,0.23184420990704693
+>WP_403103768.1 NAD(P)-dependent oxidoreductase [Streptomyces cyaneofuscatus],-18.257736,0.79524124,4,0.22577547309390678
+>WP_356063442.1 NAD(P)-dependent oxidoreductase [Streptomyces cyaneofuscatus],-16.695517,0.8410714,4,0.2271620581381297
+>WP_398071448.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC017520],-12.222205,-5.8691354,4,0.22863460783176998
+>WP_383456621.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],-18.590189,-7.114623,4,0.22997296693731709
+>HSX98862.1 MAG TPA: NAD(P)-binding domain-containing protein [Streptomyces sp.],-18.06865,-7.309561,4,0.23495960554550324
+>WP_018514177.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptomyces],-17.27609,0.33750045,4,0.22615495254363505
+>WP_234763414.1 NAD(P)-dependent oxidoreductase [Streptomyces muensis],-17.719423,-6.9836316,4,0.23238094674304974
+>WP_003991934.1 NAD(P)-dependent oxidoreductase [Streptomyces viridochromogenes],-17.22217,-6.0912166,4,0.22895902295575093
+>WP_355875089.1 NAD(P)-dependent oxidoreductase [Streptomyces cyaneofuscatus],-17.58794,-0.16964023,4,0.22589325665630225
+>WP_359529692.1 NAD(P)-dependent oxidoreductase [Streptomyces cyaneofuscatus],-17.993975,0.19452053,4,0.22709852237765207
+>WP_359221000.1 NAD(P)-dependent oxidoreductase [Streptomyces cyaneofuscatus],-16.275951,1.1358408,4,0.2259405895220396
+>WP_423652522.1 NAD(P)-dependent oxidoreductase [Streptomyces venetus],-18.270817,-6.250726,4,0.2212446078807614
+>WP_393449439.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],-17.950926,-6.2363434,4,0.2267698205035666
+>WP_381049778.1 NAD(P)-dependent oxidoreductase [Streptomyces cyaneofuscatus],-16.378721,1.7014444,4,0.23199761432150137
+>WP_398814603.1 NAD(P)-dependent oxidoreductase [Streptomyces cyaneofuscatus],-17.748854,2.2625234,4,0.23000588305419106
+>WP_188266112.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],-12.715367,-6.1250496,4,0.23595645355939068
+>WP_266787600.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],-23.452919,1.099498,0,0.20746310179847538
+>WP_355250205.1 NAD(P)-dependent oxidoreductase [Kitasatospora sp. NPDC004799],-18.99025,-0.8980251,4,0.24346574253860526
+>WP_267080898.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NBC_00059],-12.838622,-6.1492453,4,0.24395173968690814
+>WP_345661084.1 NAD(P)-dependent oxidoreductase [Streptomyces venetus],-18.452356,-6.0599413,4,0.22324626501587322
+>WP_030763712.1 NAD(P)-dependent oxidoreductase [Streptomyces griseus],-13.303518,-6.450477,4,0.24164461371890678
+>WP_389229786.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC002889],-23.54487,1.9326929,0,0.2094103452752665
+>WP_131568955.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. KM273126],-17.08596,-7.2842436,4,0.23635808121799226
+>WP_397622792.1 NAD(P)-dependent oxidoreductase [Streptomyces afghaniensis],-23.699257,2.9153287,0,0.20817412819750733
+">pdb|8WHG|A Chain A, 6-phosphogluconate dehydrogenase NAD-binding protein",-17.026533,-5.0683956,4,0.287139739479907
+>WP_397616340.1 NAD(P)-dependent oxidoreductase [Streptomyces afghaniensis],-24.083736,3.0723665,0,0.2088377834562474
+>WP_354749802.1 NAD(P)-dependent oxidoreductase [Streptomyces afghaniensis],-24.065376,2.7888687,0,0.21165001910665762
+>WP_392871011.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Kitasatospora],-25.34236,2.3232942,0,0.21204471907089387
+>WP_384571389.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC059352],-22.390615,3.7912216,0,0.2122216495781838
+>WP_352094792.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC126510],-23.969425,2.8386283,0,0.21292599068836224
+>WP_354921405.1 NAD(P)-dependent oxidoreductase [Nonomuraea sp. NPDC003804],-25.02557,4.9270563,0,0.24295074564956104
+>WP_389930556.1 NAD(P)-dependent oxidoreductase [Streptosporangium sp. NPDC000396],-22.818577,5.2833476,0,0.22610366464059886
+>WP_356596724.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],-12.612996,-4.6406884,4,0.251774872241377
+>WP_405858474.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NBC_00090],-22.709257,3.0821624,0,0.2117843755511536
+>WP_206351284.1 NAD(P)-dependent oxidoreductase [Streptomyces verrucosisporus],-18.331532,-5.043462,4,0.23448380180027173
+>WP_404111583.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC102441],-25.040676,3.0470986,0,0.2308688466764214
+>WP_185085086.1 NAD(P)-dependent oxidoreductase [Nonomuraea muscovyensis],-23.393785,6.69345,0,0.2379935274156041
+>WP_392955622.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC048142],-3.882009,9.397827,2,0.2649967359459918
+>WP_274388970.1 NAD(P)-dependent oxidoreductase [Streptomyces cavernae],-21.677206,5.2013893,0,0.2232773949868703
+>WP_432861123.1 NAD(P)-dependent oxidoreductase [Microtetraspora malaysiensis],-21.634405,6.325843,0,0.24979849722871814
+>WP_146479886.1 NAD(P)-dependent oxidoreductase [Streptomyces qinzhouensis],-24.871502,6.2328887,0,0.24402977141323468
+>WP_433345707.1 NAD(P)-dependent oxidoreductase [Microtetraspora malaysiensis],-21.602541,6.330072,0,0.24815391617076452
+>WP_382636055.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],-4.05925,7.6165447,5,0.2594672876058215
+>WP_393830694.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC048337],-3.9828491,7.8361416,2,0.2631236813140155
+>WP_328301303.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NBC_00435],-22.706224,4.1153812,0,0.23698639630473975
+>WP_356553131.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC006367],-25.776205,3.8202705,0,0.23237176084996863
+>WP_015102111.1 NAD(P)-dependent oxidoreductase [Saccharothrix espanaensis],-26.641592,-0.5167303,0,0.22577981087675061
+>WP_356885485.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC006551],-22.758327,1.9846444,0,0.20360345744767716
+>WP_405487924.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NBC_00096],-22.858492,4.1608176,0,0.24018533253749477
+>XWI99800.1 NAD(P)-dependent oxidoreductase [Saccharothrix espanaensis],-26.605879,-0.49250683,0,0.2284593869212479
+>WP_076822155.1 NAD(P)-dependent oxidoreductase [Pseudofrankia asymbiotica],-2.684113,8.565428,2,0.29361432990771813
+>WP_433257924.1 NAD(P)-dependent oxidoreductase [Streptosporangium sp. CA-135522],-23.436857,5.527641,0,0.2570965106670673
+>WP_391760869.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],-27.887613,0.67054766,0,0.22880709849073735
+>WP_351111423.1 NAD(P)-dependent oxidoreductase [Streptomyces hydrogenans],-28.224146,1.0695497,0,0.23066099032909176
+>WP_229347914.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. UNOB3_S3],14.076324,9.285604,5,0.2248571767102952
+>HWO64520.1 MAG TPA: NAD(P)-binding domain-containing protein [Umezawaea sp.],-14.870868,5.2032704,4,0.20300137837727864
+>WP_401199435.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC088762],-3.7734587,8.268391,2,0.25890567230939066
+>WP_379580402.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Nonomuraea],-23.833307,6.337163,0,0.22445127557352634
+>WP_431898492.1 NAD(P)-dependent oxidoreductase [Nonomuraea sp. bgisy101],-23.693277,6.304824,0,0.23642569959761706
+>WP_365604747.1 NAD(P)-dependent oxidoreductase [Streptomyces tirandamycinicus],-0.50624907,-3.888404,5,0.2846491241455078
+>WP_200428579.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NE5-10],-27.564732,0.9814292,0,0.2311098743043217
+>WP_351855736.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],-4.1315546,8.374521,2,0.2397583926401808
+>WP_401938144.1 NAD(P)-dependent oxidoreductase [Streptomyces hydrogenans],-28.131485,0.7284001,0,0.22633542982630905
+>WP_306871398.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptosporangium],-22.790436,6.8445477,0,0.2545645723374791
+>WP_399034194.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC051041],-4.392801,6.8354883,5,0.2559903760418844
+>WP_189455882.1 NAD(P)-dependent oxidoreductase [Streptomyces abikoensis],13.548114,10.585599,5,0.2293213197848941
+>WP_376429306.1 NAD(P)-dependent oxidoreductase [Streptomyces hydrogenans],-27.757551,1.3680078,0,0.23130407939387804
+>WP_267809128.1 NAD(P)-dependent oxidoreductase [Streptomyces tirandamycinicus],-0.617432,-3.6074266,5,0.2832904278031932
+>WP_358634073.1 NAD(P)-dependent oxidoreductase [Streptomyces abikoensis],13.342917,10.623939,5,0.22679824317061661
+>WP_358215735.1 NAD(P)-dependent oxidoreductase [Streptomyces abikoensis],14.136272,10.397686,5,0.24331854493826027
+>WP_351846414.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC001532],0.30304223,-3.5173116,5,0.25577893353148595
+>WP_043226393.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptomyces],-27.593105,1.3270569,0,0.2303557890314721
+>WP_108908932.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptomyces],-0.5565322,-3.7559767,5,0.2828540673991978
+>WP_126915293.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptomyces],13.969109,10.598857,5,0.2419589765919935
+>WP_357904365.1 NAD(P)-dependent oxidoreductase [Nonomuraea muscovyensis],-23.66109,7.0649567,0,0.24713267450747284
+>WP_170813370.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. PKU-MA01144],-0.7023712,-3.532469,5,0.2868606772198773
+>WP_397614688.1 NAD(P)-dependent oxidoreductase [Streptomyces abikoensis],14.065793,10.413995,5,0.24339184345014944
+>WP_376671870.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC056296],-0.66028833,-2.6207175,5,0.28241658050741925
+>AUD39486.1 WHU imine reductase 1 [synthetic construct],-0.36964533,-4.465759,5,0.298914034072667
+>WP_376137445.1 NAD(P)-dependent oxidoreductase [Kitasatospora sp. NPDC056327],-24.757507,2.0564544,0,0.21048448237288356
+>WP_354609316.1 NAD(P)-dependent oxidoreductase [Streptomyces panacea],3.8235245,-2.1734614,5,0.21831990251637468
+>WP_392755628.1 NAD(P)-dependent oxidoreductase [Streptomyces abikoensis],13.550008,10.0494585,5,0.22574528431732382
+>WP_399377828.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],-26.946997,2.7188396,0,0.23949633952367266
+>WP_343953666.1 NAD(P)-dependent oxidoreductase [Nonomuraea longicatena],-14.01175,6.362578,4,0.25370966593424477
+>WP_361701465.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC037389],13.216245,9.929745,5,0.2487366439512112
+>WP_166049981.1 NAD(P)-dependent oxidoreductase [Lentzea alba],-14.869693,6.544481,4,0.2342650858561198
+>WP_327303703.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NBC_01298],-26.456652,2.6873217,0,0.22805125258838055
+>WP_362686456.1 NAD(P)-dependent oxidoreductase [Streptosporangium sp. NPDC023963],-14.373757,6.017502,4,0.2523089345296224
+>WP_389190146.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC002870],14.565403,8.500127,5,0.26305256273922506
+>WP_091456529.1 NAD(P)-dependent oxidoreductase [Actinokineospora iranica],-13.777621,4.038625,4,0.22521504720052082
+>WP_388597245.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC006384],-26.551401,4.3364067,0,0.23054482673835075
+>WP_061300686.1 NAD(P)-dependent oxidoreductase [Herbidospora cretacea],-14.268461,5.6882486,4,0.25511505126953127
+>WP_309112038.1 NAD(P)-dependent oxidoreductase [Saccharothrix sp.],-14.679356,6.335214,4,0.233424809773763
+>GAB1823180.1 NAD(P)-binding domain-containing protein [Herbidospora sp. RD11066],-14.138093,6.0996165,4,0.2588457743326823
+>WP_233823200.1 NAD(P)-dependent oxidoreductase [Saccharothrix sp. S26],-14.114492,7.049057,4,0.25665834356709866
+>WP_228771703.1 NAD(P)-dependent oxidoreductase [Actinokineospora iranica],-28.332438,2.6304615,0,0.24249193580652958
+>WP_393320043.1 NAD(P)-dependent oxidoreductase [Micromonospora sp. NPDC048935],-16.692429,-5.466502,4,0.22055554707845051
+>MCM1946278.1 NAD(P)-binding domain-containing protein [Streptomyces sp. G2],-28.877928,1.9036108,0,0.23820281113594027
+>BBA84064.1 NAD-dependent oxidoreductase [Streptomyces lavendulae],-26.674547,1.3147706,0,0.22820529491207672
+>WP_344152536.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptomyces],-26.690184,1.0883702,0,0.22718157816092704
+>WP_362894016.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC048565],-1.5061148,-2.5757403,5,0.2634850316399696
+>WP_356737936.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC006368],-2.3869143,-3.8166258,5,0.267426253965237
+">WP_355570501.1 NAD(P)-dependent oxidoreductase, partial [Lentzea sp. NPDC006480]",-16.656685,-8.865393,4,0.2637735278580961
+>WP_411117361.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. 058-1L],-0.06565084,13.920251,2,0.2766587228486032
+>WP_420015775.1 NAD(P)-dependent oxidoreductase [Streptomyces microflavus],-0.5578633,12.558146,2,0.27917084870515047
+>WP_356437397.1 NAD(P)-dependent oxidoreductase [Streptomyces microflavus],0.17542933,13.332607,2,0.2828433874881629
+>MFW3461681.1 NAD(P)-dependent oxidoreductase [Streptomyces microflavus],0.77257115,14.167702,2,0.2739071573071207
+>WP_344165414.1 NAD(P)-dependent oxidoreductase [Nocardiopsis rhodophaea],-29.775913,5.603982,0,0.25506442930640244
+>XQE81731.1 NAD(P)-dependent oxidoreductase [Streptomyces microflavus],0.58185154,13.103326,2,0.2790890574856639
+>WP_391456119.1 NAD(P)-dependent oxidoreductase [Streptomyces microflavus],-0.5227969,11.894668,2,0.28787390712134364
+>CAM3802251.1 NAD(P)-binding domain-containing protein [Nocardiopsis rhodophaea],-28.843527,4.3160954,0,0.23708058366871843
+>WP_382198005.1 NAD(P)-dependent oxidoreductase [Streptomyces microflavus],-0.0055923276,11.958969,2,0.2791196778165772
+>WP_015610874.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptomyces],-0.21029073,12.710387,2,0.28069631660024724
+>WP_326684691.1 NAD(P)-dependent oxidoreductase [Streptomyces microflavus],-0.6782233,13.694187,2,0.2819438638911905
+>WP_355126218.1 NAD(P)-dependent oxidoreductase [Streptomyces microflavus],1.1344852,13.829486,2,0.2767149543120002
+>WP_201106278.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. MBT58],-0.8864765,13.34185,2,0.28882539794099854
+>WP_164356008.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptomyces],-0.3220014,13.305445,2,0.2830196342082939
+>WP_351586298.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC000151],19.495123,2.5601993,1,0.2645584260574495
+>WP_399581478.1 NAD(P)-dependent oxidoreductase [Streptomyces microflavus],0.24380632,12.556715,2,0.28053268278488
+>WP_364619958.1 NAD(P)-dependent oxidoreductase [Streptomyces microflavus],-1.158334,12.783128,2,0.2874107232398858
+>WP_344108376.1 NAD(P)-dependent oxidoreductase [Nocardiopsis rhodophaea],-29.323221,4.8168344,0,0.23292698345117868
+>WP_382072600.1 NAD(P)-dependent oxidoreductase [Streptomyces microflavus],1.4568478,13.538433,2,0.2767437250927241
+>WP_401559389.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC088801],10.5652895,-3.9967847,1,0.2751161723024516
+>WP_391131509.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC012474],10.4417925,-4.0448823,1,0.28001303624625157
+>WP_355081737.1 NAD(P)-dependent oxidoreductase [Streptomyces microflavus],0.569429,12.0731735,2,0.2833365751838042
+>WP_366263600.1 NAD(P)-dependent oxidoreductase [Streptomyces microflavus],-1.3705839,11.817477,2,0.2975317958228115
+>WP_384166123.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC057424],5.493446,-1.3034985,5,0.2852671202585753
+>WP_102908076.1 NAD(P)-dependent oxidoreductase [Streptomyces cahuitamycinicus],9.900918,-4.1287866,1,0.2771200058034775
+>WP_356416422.1 NAD(P)-dependent oxidoreductase [Streptomyces microflavus],0.8695591,12.487623,2,0.28418806185224643
+>WP_352095080.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC126510],6.6198254,-3.609545,5,0.2879523588752104
+>WP_399929040.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC053048],27.187918,2.042374,1,0.28491665618588224
+>WP_350922342.1 NAD(P)-dependent oxidoreductase [Streptomyces goshikiensis],-0.95399106,15.861763,2,0.28470375240852536
+>WP_344433243.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptomyces],5.078425,10.429715,1,0.2963101165463226
+>WP_402611498.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC092370],13.05202,-2.8694682,1,0.27551803845749157
+>WP_397836569.1 NAD(P)-dependent oxidoreductase [Streptomyces luteogriseus],8.530434,-9.680746,5,0.28038256096117425
+>WP_389965594.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC013187],4.433751,-5.7249928,5,0.28091640600422085
+>WP_397896029.1 NAD(P)-dependent oxidoreductase [Streptomyces luteogriseus],8.820531,-9.793658,5,0.27601423167219064
+>WP_397667085.1 NAD(P)-dependent oxidoreductase [Streptomyces luteogriseus],9.011525,-9.277867,5,0.267444392246028
+>WP_385657920.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC059696],4.3076577,-7.2033353,5,0.282780896897284
+>WP_402709098.1 NAD(P)-dependent oxidoreductase [Streptomyces tibetensis],4.245539,-5.654301,5,0.2837300926747948
+>WP_392358924.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC016172],15.4431505,-2.9970226,1,0.2747780128761574
+>WP_397863222.1 NAD(P)-dependent oxidoreductase [Streptomyces luteogriseus],8.498985,-9.129125,5,0.27986530342487376
+>WP_030663893.1 NAD(P)-dependent oxidoreductase [Streptomyces cellulosae],4.937299,-9.2959795,5,0.28564900099629104
+>WP_391411074.1 NAD(P)-dependent oxidoreductase [Streptomyces luteogriseus],8.673479,-9.118939,5,0.27515904590336965
+>WP_398658096.1 NAD(P)-dependent oxidoreductase [Streptomyces cellulosae],5.158273,-9.470327,5,0.28189030400028936
+>WP_361932613.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC029044],19.185715,1.4558033,1,0.2832506738527857
+>WP_365968951.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],4.9309587,10.474128,2,0.2988009982638889
+>WP_434598912.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. A5-4],0.056151185,15.421342,2,0.2762514621721775
+>WP_328395372.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NBC_00390],-2.2239811,12.792662,2,0.2979973687065972
+>WP_356665145.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC006265],21.847294,0.56593263,1,0.28009919445924086
+>WP_351640093.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC002130],18.687595,-0.3394642,1,0.2686819982047033
+>WP_397755835.1 NAD(P)-dependent oxidoreductase [Streptomyces luteogriseus],8.6955185,-10.008175,5,0.28097282435356163
+>WP_392121887.1 NAD(P)-dependent oxidoreductase [Streptomyces paradoxus],14.855753,-2.3542442,1,0.26959469984677503
+>GAA2014705.1 NAD(P)-binding domain-containing protein [Nocardiopsis rhodophaea],-29.784393,5.601713,0,0.2611006323154682
+>WP_062929590.1 NAD(P)-dependent oxidoreductase [Streptomyces qaidamensis],21.515623,-2.2338514,1,0.2743777393893361
+>WP_053667941.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NRRL B-1140],4.422451,-3.9623697,5,0.2797205247461595
+>WP_386504858.1 NAD(P)-dependent oxidoreductase [Streptomyces paradoxus],20.05383,-2.0248685,1,0.27396790989320285
+>WP_390493061.1 NAD(P)-dependent oxidoreductase [Streptomyces goshikiensis],-0.8849479,15.789741,2,0.2827806569109059
+>WP_391202711.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],16.66439,-1.9263155,1,0.27259379685527146
+>WP_402370571.1 NAD(P)-dependent oxidoreductase [Streptomyces paradoxus],14.662797,-2.3081641,1,0.26910485161675346
+>WP_184908190.1 NAD(P)-dependent oxidoreductase [Streptomyces luteogriseus],8.56616,-7.3335147,5,0.28144862113978325
+>WP_381102882.1 NAD(P)-dependent oxidoreductase [Streptomyces collinus],20.0747,-1.0335578,1,0.2781921797729903
+>WP_390994379.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC007984],17.1086,-1.966951,1,0.27114025591198443
+>WP_107459996.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptomyces],21.545593,-4.1670947,1,0.26931074251630893
+>WP_403741519.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],5.117156,-7.567111,5,0.2563414093632026
+>WP_184850896.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptomyces],23.726086,-1.0339916,1,0.2696169972018361
+>WP_328429293.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NBC_00443],16.081741,-5.05634,1,0.2640464859779435
+>WP_164412631.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. SID12488],17.008718,2.0212502,1,0.2752523711233428
+>WP_306930829.1 NAD(P)-dependent oxidoreductase [Streptomyces luteogriseus],20.253128,-5.4314256,1,0.2793928204160748
+>WP_403233290.1 NAD(P)-dependent oxidoreductase [Streptomyces luteogriseus],24.24049,-2.3173995,1,0.2700774067580098
+>WP_376646093.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC056373],18.434145,-0.74326605,1,0.2719043256457807
+>WP_398735623.1 NAD(P)-dependent oxidoreductase [Streptomyces luteogriseus],20.678295,-0.09581891,1,0.2667394824300952
+>WP_393509146.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. Y7],22.73173,0.57014835,1,0.2798378684303977
+>WP_399776508.1 NAD(P)-dependent oxidoreductase [Streptomyces paradoxus],13.188771,-2.1070452,1,0.2777897227894176
+>WP_359157730.1 NAD(P)-dependent oxidoreductase [Streptomyces collinus],21.740343,-5.5664377,1,0.2699976962824863
+>WP_104781117.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptomyces],24.28661,-3.255368,1,0.27106352526732164
+>WP_142158594.1 NAD(P)-dependent oxidoreductase [Streptomyces collinus],20.725489,-2.423836,1,0.2698794278231534
+>WP_398671479.1 NAD(P)-dependent oxidoreductase [Streptomyces collinus],22.277466,-0.558689,1,0.2783565585460727
+>WP_189592904.1 NAD(P)-dependent oxidoreductase [Streptomyces massasporeus],23.23064,-2.3668606,1,0.27001454773976746
+>NEE09045.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. SID7499],22.991594,-1.3880279,1,0.26951727562079125
+>WP_184565653.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptomyces],19.43768,-2.295237,1,0.26936437947180136
+>WP_358283273.1 NAD(P)-dependent oxidoreductase [Streptomyces massasporeus],24.521214,-0.931134,1,0.27828178020438765
+>WP_358570927.1 NAD(P)-dependent oxidoreductase [Streptomyces massasporeus],25.535778,-2.8628538,1,0.26943014125631315
+>WP_403128124.1 NAD(P)-dependent oxidoreductase [Streptomyces collinus],23.421522,-2.9655502,1,0.2697998457886153
+>WP_394724270.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. M41],5.3965607,-1.603972,5,0.2678925228439999
+>WP_366390919.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],1.6904685,14.459081,2,0.2833746450918692
+>WP_359637669.1 NAD(P)-dependent oxidoreductase [Streptomyces iakyrus],21.039898,-4.233275,1,0.2674887300741793
+>WP_031110017.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptomyces],23.343128,-1.3295916,1,0.27106129039417615
+>WP_401869301.1 NAD(P)-dependent oxidoreductase [Streptomyces iakyrus],17.863306,-3.0746002,1,0.26850274596551454
+>WP_398768807.1 NAD(P)-dependent oxidoreductase [Streptomyces massasporeus],21.43451,-2.9350324,1,0.26960831459122475
+>WP_358611358.1 NAD(P)-dependent oxidoreductase [Streptomyces massasporeus],18.644266,-2.13601,1,0.2722528631036932
+>WP_358338226.1 NAD(P)-dependent oxidoreductase [Streptomyces massasporeus],21.288868,-1.6466463,1,0.27321940720683396
+>WP_388171244.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptomyces],19.02244,-3.3843493,1,0.26703808203289403
+>WP_381460856.1 NAD(P)-dependent oxidoreductase [Streptomyces massasporeus],21.480476,-0.91317177,1,0.2741710521556713
+>WP_356439482.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],23.793322,-5.222583,1,0.27265313659051454
+>WP_390979979.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC012466],12.448908,-1.6324522,1,0.2889744408604272
+>WP_221759026.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptomyces],25.116318,-2.7781427,1,0.27028663712318496
+>WP_031134669.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptomyces],7.132483,-4.005763,1,0.3002527924097748
+>WP_381643477.1 NAD(P)-dependent oxidoreductase [Streptomyces chartreusis],12.639516,0.91751,1,0.2858817360617898
+>WP_391202777.1 NAD(P)-dependent oxidoreductase [Streptomyces iakyrus],18.676058,-2.8119097,1,0.27150888154000946
+>WP_185014327.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. AK010],22.733355,-2.0954788,1,0.27129202178030304
+>WP_391897604.1 NAD(P)-dependent oxidoreductase [Streptomyces iakyrus],19.72213,-4.3411527,1,0.27158496997974535
+>GAA2053424.1 NAD(P)-binding domain-containing protein [Nocardiopsis rhodophaea],-29.46861,4.952027,0,0.24020489655087926
+>WP_403583848.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC093598],16.917582,-3.9609644,1,0.2682624328818787
+>WP_365054830.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC093982],10.559435,-1.6632625,1,0.28279558175340647
+>WP_033308401.1 NAD(P)-dependent oxidoreductase [Streptomyces iakyrus],19.183516,-4.5177374,1,0.2785808421947338
+>WP_363121961.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC050674],22.36034,-4.367592,1,0.27000617338752103
+>WP_147997723.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. uw30],7.80656,-2.5480788,5,0.30462790338278617
+>WP_358517472.1 NAD(P)-dependent oxidoreductase [Streptomyces massasporeus],23.736378,-2.3803716,1,0.2704381461095328
+>WP_030838443.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptomyces],9.190949,-7.8602986,5,0.27042306713784986
+>WP_435208675.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. bgisy034],5.1281343,-3.6372762,5,0.2912789290200179
+>WP_358311954.1 NAD(P)-dependent oxidoreductase [Streptomyces massasporeus],25.05632,-0.6267513,1,0.2905538025929872
+>WP_381436301.1 NAD(P)-dependent oxidoreductase [Streptomyces massasporeus],20.767138,-3.416985,1,0.2725786665071943
+>WP_389447291.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC012935],7.0092144,-2.7567575,5,0.29456234299373946
+>WP_097221406.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],22.468554,-2.797632,1,0.2669925625476773
+>WP_406206884.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],16.09721,-4.160116,1,0.27164657027633105
+>WP_393064955.1 NAD(P)-dependent oxidoreductase [Streptomyces massasporeus],18.619877,-2.2042868,1,0.2733106516828441
+>WP_388028213.1 NAD(P)-dependent oxidoreductase [Streptomyces chartreusis],14.579698,2.8180146,1,0.2796952218720407
+>WP_361109843.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC046832],5.347337,-8.034394,5,0.2630409906374528
+>WP_383599136.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],8.324859,4.3405538,1,0.3147277325094736
+>WP_405590302.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NBC_01092],6.833127,-1.6958978,5,0.31596817016601564
+>WP_387845987.1 NAD(P)-dependent oxidoreductase [Streptomyces collinus],25.209867,-1.9973202,1,0.2740787544635811
+>WP_391396960.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC008343],14.8701725,-4.0083766,1,0.28174259686710856
+>WP_248506153.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. D2-8],23.260775,-3.4663045,1,0.27359239982836175
+>WP_380862288.1 NAD(P)-dependent oxidoreductase [Streptomyces coerulescens],4.862565,-4.278183,5,0.2792667684330282
+>WP_355825676.1 NAD(P)-dependent oxidoreductase [Streptomyces iakyrus],19.356134,-3.6600919,1,0.26840965193931504
+>WP_346180643.1 NAD(P)-dependent oxidoreductase [Streptomyces osmaniensis],13.714151,3.06583,1,0.2833047988840225
+>WP_093747575.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptomyces],14.569333,2.8954012,1,0.27992967804674346
+>WP_366714515.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC047880],4.9402037,-7.421448,5,0.26419963452639994
+>WP_327593216.1 NAD(P)-dependent oxidoreductase [Streptomyces chartreusis],11.737034,0.75336784,1,0.279815005935001
+>WP_381455884.1 NAD(P)-dependent oxidoreductase [Streptomyces chartreusis],13.524364,3.130906,1,0.28250928679700654
+>WP_006374254.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptomyces],16.943306,1.8513284,1,0.27619846742161197
+>WP_381038080.1 NAD(P)-dependent oxidoreductase [Streptomyces hawaiiensis],9.650393,-2.5559218,1,0.28124545318911776
+>WP_359097758.1 NAD(P)-dependent oxidoreductase [Streptomyces chartreusis],11.624367,1.9327407,1,0.28239844222662824
+>WP_365107904.1 NAD(P)-dependent oxidoreductase [Streptomyces chartreusis],10.799383,1.9003518,1,0.28519462816642993
+>WP_432192836.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. bgisy027],4.8417935,-3.5809164,5,0.2919780003984636
+>WP_359045416.1 NAD(P)-dependent oxidoreductase [Streptomyces chartreusis],15.079195,3.1677248,1,0.28029704495311186
+>WP_271666274.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. HUAS 31],11.913045,2.6488068,1,0.28525468717119107
+>WP_125525137.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptomyces],12.498296,2.144813,1,0.28233239787194864
+>WP_150499468.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptomyces],11.844534,1.1934744,1,0.28068974042179606
+>WP_161368861.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. SID5643],10.473686,-7.276881,1,0.280240864866109
+>WP_391255120.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC007907],7.139069,-9.613527,5,0.2646870965125577
+>WP_126901682.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptomyces],11.263344,2.4479275,1,0.28271119602601535
+>WP_362042538.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC029041],7.8400974,-6.2188845,5,0.2817692355274753
+>XWG67062.1 NAD(P)-dependent oxidoreductase [Streptomyces chartreusis],10.263095,0.5714601,1,0.2831731211858165
+>WP_362239542.1 NAD(P)-dependent oxidoreductase [Streptomyces tibetensis],11.790435,-3.8638194,1,0.2805485067142782
+>WP_234849586.1 NAD(P)-dependent oxidoreductase [Streptomyces indiaensis],7.0536613,-9.551249,5,0.26544491556666844
+>WP_175410351.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. TRM64462],-2.3179586,-3.7178197,4,0.2325280464735607
+>MCZ4609501.1 NAD(P)-binding domain-containing protein [Streptomyces sp. Lzd4kr],12.728497,2.6330662,1,0.2793971360331834
+>WSQ12328.1 NAD(P)-binding domain-containing protein [Streptomyces sp. NBC_01231],5.786689,-5.0479984,5,0.2739540896431766
+>WP_175435237.1 NAD(P)-dependent oxidoreductase [Streptomyces hawaiiensis],6.9055724,-4.8604927,5,0.2857240105317498
+>WP_107907555.1 NAD(P)-dependent oxidoreductase [Streptomyces chartreusis],11.787236,0.52141607,1,0.28215383921408094
+>WP_383233624.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC057301],11.086905,-1.6986697,1,0.27230203031289457
+>WP_402056501.1 NAD(P)-dependent oxidoreductase [Streptomyces massasporeus],21.386562,1.4661812,1,0.29497977619620686
+>WP_190903018.1 NAD(P)-dependent oxidoreductase [Streptomyces tuirus],16.180696,-0.9245713,1,0.2638947971742161
+>WP_359452195.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptomyces],12.451638,1.872625,1,0.2849881978147359
+>WP_381541348.1 NAD(P)-dependent oxidoreductase [Streptomyces chartreusis],11.204885,1.0362592,1,0.28571296460700757
+>WP_266470839.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],7.854486,-4.4543877,5,0.27402673586450443
+>WP_376017970.1 NAD(P)-dependent oxidoreductase [Streptomyces chartreusis],12.921803,1.9198279,1,0.28445141724865847
+>WP_392713522.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],16.836021,3.4074748,1,0.2628440600913643
+>WP_362379037.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],11.304418,-1.9101446,1,0.28606055160162824
+>WP_344462995.1 NAD(P)-dependent oxidoreductase [Streptomyces hawaiiensis],9.697708,-9.180949,1,0.26948100388652146
+>WP_388212871.1 NAD(P)-dependent oxidoreductase [Streptomyces chartreusis],13.351821,1.8714701,1,0.2849662087180398
+>WP_283970530.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. 378],14.335543,-1.5332841,1,0.28158086397832494
+>MBR8639255.1 NAD(P)-dependent oxidoreductase [Streptomyces tuirus],8.296635,-4.042011,5,0.26315096973971486
+>WP_403447858.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC093568],5.6065226,-3.00855,5,0.2797305084938227
+>WP_328883183.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NBC_00299],8.437383,3.502372,1,0.28123068571882787
+>WP_427842383.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. Marseille-Q5077],8.3192835,4.080777,1,0.27955554420798523
+>WP_365262062.1 NAD(P)-dependent oxidoreductase [Streptomyces tuirus],24.055798,0.99750775,1,0.26435356268577703
+>WP_381111871.1 NAD(P)-dependent oxidoreductase [Streptomyces hawaiiensis],6.929844,-5.1058784,5,0.2876193370883312
+>HLL34118.1 MAG TPA: NAD(P)-binding domain-containing protein [Streptomyces sp.],19.80223,5.75667,1,0.26500913259145376
+>WP_030044903.1 NAD(P)-dependent oxidoreductase [Streptomyces resistomycificus],6.136874,-5.539507,5,0.2830471462673611
+>WP_330287205.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NBC_00576],17.071463,1.9511287,1,0.283225088408499
+>WP_399805737.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC052773],19.806194,5.7574,1,0.26509957700162323
+>WP_365766221.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC052676],19.80489,5.755587,1,0.2647880863498997
+>WP_363038492.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [unclassified Streptomyces],8.456733,3.3946435,1,0.2744392572447311
+>WP_369269574.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. R11],8.252272,3.5588846,1,0.2739501395494835
+>WP_298565248.1 NAD(P)-dependent oxidoreductase [Streptomyces luteogriseus],18.02662,-1.3787438,1,0.2744640235518133
+>WP_361305308.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC024017],12.289164,-2.3260646,1,0.2877242219969881
+>WP_424210810.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. BI20],3.0356634,-6.032669,5,0.27004521944707494
+>MBV2155284.1 NAD(P)-binding domain-containing protein [Kitasatospora sp. SUK 42],-7.687236,-7.7142124,4,0.24301346601065943
+>MBO1414584.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. FH025],-7.896472,-7.6708436,4,0.249813428975768
+>WP_307806439.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. FH025],-7.4725943,-7.8233743,4,0.24406284239233994
+>WP_308271962.1 NAD(P)-dependent oxidoreductase [Kitasatospora sp. SUK 42],-7.4056664,-7.8500443,4,0.2377781352930368
+>WP_079912835.1 NAD(P)-dependent oxidoreductase [Paenibacillus sp. 32352],-7.0934925,11.558874,3,0.2758508993033022
+>WP_192702170.1 NAD(P)-dependent oxidoreductase [Paenibacillus sp. OAS669],-7.1189537,11.567008,3,0.27291199802971494
+>WP_419160436.1 NAD(P)-dependent oxidoreductase [Rossellomorea sp. BNER],-6.267216,11.736408,3,0.27994088421297225
+>WP_189823582.1 NAD(P)-dependent oxidoreductase [Streptomyces finlayi],5.847675,-12.831809,5,0.25749337910026904
+>WP_391903539.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC001678],27.072235,2.2978854,1,0.3014943029744055
+>WP_311613567.1 NAD(P)-dependent oxidoreductase [Streptomyces hesseae],27.084196,2.2771924,1,0.3047748398700547
+>WP_401740957.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC087440],5.868215,-12.830176,5,0.25513910457787925
+>GGP64938.1 3-hydroxyisobutyrate dehydrogenase [Saccharothrix coeruleofusca],3.14135,2.092323,5,0.24079468595459808
+>WP_268248803.1 NAD(P)-dependent oxidoreductase [Saccharothrix coeruleofusca],3.3057191,4.00694,5,0.24085844956435165
+>WP_276515915.1 NAD(P)-dependent oxidoreductase [Saccharothrix coeruleofusca],3.3161612,4.1536536,5,0.24768661929522187
+>WP_379530652.1 NAD(P)-dependent oxidoreductase [Nonomuraea purpurea],-7.825045,-0.7184273,5,0.26618134690633
+>MBP2337561.1 3-hydroxyisobutyrate dehydrogenase-like beta-hydroxyacid dehydrogenase [Saccharothrix coeruleofusca],3.112169,1.9742374,5,0.23986584092506488
+>WP_184074226.1 NAD(P)-dependent oxidoreductase [Nocardiopsis mwathae],-11.573841,0.13028485,4,0.2722772961874869
+>WP_344160550.1 NAD(P)-dependent oxidoreductase [Nocardiopsis rhodophaea],-11.54527,0.7313328,4,0.2496163394000079
+>WP_344099709.1 NAD(P)-dependent oxidoreductase [Nocardiopsis rhodophaea],-11.53084,0.7687526,4,0.25030257250811605
+>WP_344085342.1 MULTISPECIES: NAD(P)-dependent oxidoreductase [Streptomyces],-3.663786,0.46116665,4,0.27476875355701574
+>WP_357819557.1 NAD(P)-dependent oxidoreductase [Nonomuraea sp. NPDC046802],-7.835233,-0.7147083,5,0.2716079555680727
+>WP_199616965.1 NAD(P)-dependent oxidoreductase [Paenibacillus alkalitolerans],-7.0317354,12.309965,3,0.25241176337952825
+>MFD0382201.1 NAD(P)-dependent oxidoreductase [Streptomyces stramineus],-3.6524827,0.47830543,5,0.27353921705676665
+>MCP3742371.1 NAD(P)-binding domain-containing protein [Rossellomorea sp. BNER],-5.6825767,11.397585,3,0.2630572488121953
+>WP_084134736.1 NAD(P)-dependent oxidoreductase [Paenibacillus harenae],-6.9860687,12.289237,3,0.2655050754547119
+>WP_141983583.1 NAD(P)-dependent oxidoreductase [Saccharothrix saharensis],2.5768783,1.0172292,5,0.22582394367939718
+>MET0493748.1 MAG: NAD(P)-binding domain-containing protein [Actinoplanes sp.],-9.328952,-7.55357,5,0.2522315336798979
+>WP_219537682.1 NAD(P)-dependent oxidoreductase [Nonomuraea guangzhouensis],-7.699842,-0.6970816,5,0.27918850114321137
+>WP_387492477.1 NAD(P)-dependent oxidoreductase [Saccharothrix saharensis],2.5664022,1.0262135,5,0.22211688273661845
+>WP_033434776.1 NAD(P)-dependent oxidoreductase [Saccharothrix syringae],3.3870244,2.4507022,5,0.24074973160971697
+>WP_201440934.1 NAD(P)-dependent oxidoreductase [Saccharothrix sp. 6-C],2.417463,0.84659576,5,0.24475040951290647
+>WP_378438775.1 NAD(P)-dependent oxidoreductase [Amycolatopsis sp. NPDC057786],16.966055,4.314877,5,0.24570645226372612
+>WP_388979422.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC002573],23.424623,5.308886,5,0.26832046251907093
+>WP_310774446.1 NAD(P)-dependent oxidoreductase [Brevibacillus brevis],-5.0041833,11.089614,3,0.3397729618033183
+>WP_355914258.1 NAD(P)-dependent oxidoreductase [Streptomyces sp. NPDC004533],23.424541,5.306144,5,0.26919024699443095

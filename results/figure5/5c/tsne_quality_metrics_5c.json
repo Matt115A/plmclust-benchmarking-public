@@ -1,0 +1,23 @@
+{
+  "dataset_info": {
+    "total_sequences": 2929,
+    "total_clusters": 6,
+    "target_name": "5c"
+  },
+  "clustering_quality": {
+    "silhouette_score": 0.3319446855147938,
+    "calinski_harabasz_score": 2054.0386783861313,
+    "davies_bouldin_score": 1.0889124973301116
+  },
+  "cluster_separation": {
+    "avg_inter_cluster_distance": 57.38329149285584,
+    "avg_intra_cluster_distance": 24.34048265504505,
+    "separation_ratio": 2.3575247995734383
+  },
+  "cluster_size_distribution": {
+    "cluster_size_std": 79.87344156017484,
+    "cluster_size_cv": 0.1636192042885111,
+    "largest_cluster_size": "582",
+    "smallest_cluster_size": "345"
+  }
+}

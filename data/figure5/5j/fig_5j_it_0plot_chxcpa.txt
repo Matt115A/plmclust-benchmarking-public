@@ -1,0 +1,62 @@
+import numpy as np
+import matplotlib.pyplot as plt
+from matplotlib import cm
+
+# Data in desired order: SrIRED, C0, C1, C2,C3, C4, C5
+labels = ["SrIRED", "C0", "C1", "C2", "C3", "C4", "C5"]
+means = np.array([9.964752609, 3.434839465, 13.64308148, 14.80611953, -0.42359561, -0.464115121, 5.717169097])
+stds  = np.array([0.839552007, 0.842506539, 3.112364049, 0.950651505, 0.636730433, 0.206565082, 3.352725971])
+
+# Set negative means to zero and identify which to show error bars for
+means_adj = np.clip(means, 0, None)
+show_err = means > 0  # only show error bars for original positive means
+
+# Create plot
+fig, ax = plt.subplots(figsize=(8, 5))
+
+n = len(labels)
+bar_height = 0.8
+y_positions = np.arange(n)
+
+# Gradient array for bar fills
+gradient = np.linspace(0, 1, 256).reshape(1, -1)
+
+# Plot each bar with gradient and conditionally add error bars
+for y, (m_adj, m_orig, std) in enumerate(zip(means_adj, means, stds)):
+    # Draw gradient bar from 0 to adjusted mean
+    ax.imshow(
+        gradient,
+        aspect='auto',
+        extent=(0, m_adj, y - bar_height/2, y + bar_height/2),
+        cmap=cm.Oranges,
+        origin='lower'
+    )
+    # Add error bar if original mean was positive
+    if m_orig > 0:
+        ax.errorbar(
+            m_adj, y,
+            xerr=std,
+            fmt='none',
+            ecolor='black',
+            capsize=4,
+            linewidth=1
+        )
+
+# Configure axes
+ax.set_yticks(y_positions)
+ax.set_yticklabels(labels)
+ax.set_xlabel("Specific activity against chxcpa (s-1)")
+ax.set_xlim(0, means_adj.max() + stds.max())
+ax.set_ylim(-0.5, n - 0.5)
+
+# Remove gridlines and spines
+ax.grid(False)
+for spine in ax.spines.values():
+    spine.set_visible(False)
+
+# Invert y-axis so SrIRED is at top
+ax.invert_yaxis()
+
+plt.tight_layout()
+plt.savefig('pLM-clust-chxcpa-It0.png')
+plt.show()

@@ -1,0 +1,23 @@
+{
+  "dataset_info": {
+    "total_sequences": 345,
+    "total_clusters": 6,
+    "target_name": "5h"
+  },
+  "clustering_quality": {
+    "silhouette_score": 0.35245554116358,
+    "calinski_harabasz_score": 277.3018716590758,
+    "davies_bouldin_score": 0.8462616326936794
+  },
+  "cluster_separation": {
+    "avg_inter_cluster_distance": 20.93329297490269,
+    "avg_intra_cluster_distance": 8.728398887205708,
+    "separation_ratio": 2.398297012478108
+  },
+  "cluster_size_distribution": {
+    "cluster_size_std": 37.824595172982356,
+    "cluster_size_cv": 0.6578190464866497,
+    "largest_cluster_size": "112",
+    "smallest_cluster_size": "7"
+  }
+}
